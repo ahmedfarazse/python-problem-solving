@@ -1,3 +1,5 @@
+# Even and Odd Counter
+
 numbers = [12, 7, 9, 20, 33, 44, 51, 60]
 i = 0;
 evencount = 0; 
