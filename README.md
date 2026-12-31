@@ -41,6 +41,15 @@ Every problem follows this workflow:
 6. Test edge cases.
 7. Review and optimize the code.
 
+## Author
+
+**Ahmed Faraz**
+
+BS Software Engineering Student
+
+GitHub: [@ahmedfarazse](https://github.com/ahmedfarazse)
+
+
 ---
 
 **Consistency over shortcuts. Learning by solving problems.**
